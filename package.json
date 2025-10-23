@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kccd/captcha.git"
+    "url": "git+https://github.com/pxgo/capjs-demo.git"
   },
   "author": "pxgo",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kccd/captcha/issues"
+    "url": "https://github.com/pxgo/capjs-demo/issues"
   },
-  "homepage": "https://github.com/kccd/captcha#readme",
+  "homepage": "https://github.com/pxgo/capjs-demo#readme",
   "description": "",
   "dependencies": {
     "@cap.js/server": "^4.0.3",
