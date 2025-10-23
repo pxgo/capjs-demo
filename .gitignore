@@ -1,0 +1,7 @@
+node_modules
+.vscode
+.idea
+dist
+.env.production
+.env.development
+cap-tokens.json
